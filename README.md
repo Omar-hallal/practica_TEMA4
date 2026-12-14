@@ -1,6 +1,6 @@
 [README.md](https://github.com/user-attachments/files/36280881/README.md)[Upl# tu_nomre_y_edad.py
 
-Práctica básica de programación en Python enfocada en el uso de entrada y salida de datos (`input` y `print`), manejo de variables y estructuración mediante funciones.
+Práctica básica de programación en Python enfocada en el uso de entrada y salida de datos (`input` y `print`), manejo de variables.
 
 ## ¿Qué hace el programa?
 
